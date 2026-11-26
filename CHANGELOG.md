@@ -1,3 +1,8 @@
+# unreleased
+
+- Develop on Ruby 4.0.10 (was 3.4.9). The gem itself still requires Ruby 2.5.1 or
+  newer.
+
 # 0.0.3
 
 - Externalize evaluation prequel and sequel funcationality into `_dslblend_`
